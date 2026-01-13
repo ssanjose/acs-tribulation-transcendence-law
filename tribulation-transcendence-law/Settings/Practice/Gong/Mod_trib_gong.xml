@@ -1,0 +1,74 @@
+<Gongs><List>
+
+	<Gong Name="Mod_trib_gong1">
+		<DisplayName>Tribulation Transcendence Law</DisplayName>
+    <Desc> A maddened cultivator defied heavenly arrangement and forged this Law. This Law allows one to advance by absorbing heavenly tribulation lightning to one's body. However, doing so goes against the ways of heaven and will bring condemnation upon the cultivator. By cultivating this Law, one will be able to resist all tribulations and even harness their power, giving one a chance to surpass the heavens.</Desc>
+    <SelectDesc>One will excel in both protection and magic using lightning, but will have to overcome heavenly tribulation regularly. Are you sure you want to follow this Law?</SelectDesc>
+		<FiveBaseNeed>5,8,-1,5,1</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>Shui</ElementKind>
+		<!-- <Hide>1</Hide> -->
+		<Skill>
+      <li>jiangdao</li> <!-- lecture -->
+      <li>ciqi</li> <!-- gift -->
+			<li>bihu</li> <!-- protect -->
+		</Skill>
+
+    <Stages>
+
+<!-- QS -->
+
+			<Stage Name="Mod_trib_law_stage1" Level="3">
+				<DisplayName>Lightning Qi</DisplayName>
+				<Desc>The first step. Create a spark of Qi, transmute it to lightning and use it to purify the body.</Desc>
+				<Value>1400</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>Lightning Qi</DisplayName>
+						<Desc>Create a spark of lightning Qi. [color=#D06508]\nThis breakthrough is more difficult for characters with low constitution.[/color]</Desc>
+						<CostTime>100</CostTime>
+						<SuccessChange>Physique_1_5_25</SuccessChange>
+						<FailedChangeAdd>Physique_1_5_25</FailedChangeAdd>
+						<AddModifier></AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>Lightning Purification</DisplayName>
+						<Desc>Purify the body with lightning Qi. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh.[/color]</Desc>
+						<NeckCountdown>100</NeckCountdown>
+						<ThunderValue>2000</ThunderValue>
+						<AddModifier>Gong_Qi</AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+<!-- CS -->
+
+			<Stage Name="Mod_trib_law_stage2" Level="4">
+				<DisplayName>Lightning Tempering</DisplayName>
+				<Desc>The second step. Bolster the body then confront the first heavenly tribulation.</Desc>
+				<Value>2000</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>Lightning Integration</DisplayName>
+				        <Desc>Harmonize lightning Qi with the help of medicine to prepare the body for the heavenly tribulation.</Desc>
+						<CostTime>100</CostTime>
+						<ItemCost>
+			                <Item name= "Item_Dan_Ling"/>
+						</ItemCost>
+						<AddModifier>Mod_trib_modifiers_trib1</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Thunder">
+						<DisplayName>Tempering Tribulation</DisplayName>
+						<Desc>Overcome the heavenly tribulation and absorb lightning to advance.</Desc>
+						<NeckCountdown>4200</NeckCountdown>
+						<ThunderValue>1000</ThunderValue>
+						<AddModifier></AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+
+    </Stages>
+  </Gong>
+
+</List></Gongs>
