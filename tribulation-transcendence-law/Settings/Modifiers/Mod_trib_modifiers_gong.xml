@@ -1,0 +1,27 @@
+<ModifierDefs><List>
+
+<!-- QS -->
+
+  <Modifier Name="Mod_trib_modifiers_gong1_innercurrent" Type="Normal">
+		<DisplayName>Inner Current</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>  
+			<li Name="NutritionToJingYuanK" AddP="0.1"/>
+			<li Name="FatigueConsumeConstant" BAddP="-0.1"/>
+			<li Name="FatigueRecoveryConstant" AddP="0.1"/>
+		</Properties>
+	</Modifier>
+
+  <Modifier Name="Mod_trib_modifiers_gong1_lightningdip" Type="Normal">
+		<DisplayName>Lightning Dip</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+      <li Name="NpcLingMaxValue" BAddP="0.15" /> <!-- 15% base max qi-->
+		</Properties>
+	</Modifier>
+
+</List></ModifierDefs>

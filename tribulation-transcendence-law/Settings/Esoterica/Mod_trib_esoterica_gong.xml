@@ -1,0 +1,31 @@
+<Esotericas><List>
+
+<!-- QS -->
+
+	<Esoterica Name="Mod_trib_gong1_innercurrent">
+    <DisplayName>Inner Current</DisplayName>
+		<Icon>res/Sprs/ui/icon_zhandoufashu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>2</Difficulty>
+		<Desc>Ignite an inner current of Qi that follow the proprieties of lightning, greatly increase the cultivator Stamina Conversion Rate and Energy.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Shui</Element>
+		<Type>None</Type>
+		<EffectDesc>[size=10][color=#D06508]Greatly increases Stamina Conversion Rate and Energy.[/color][/size]</EffectDesc>
+		<Modifier>Mod_trib_modifiers_gong1_innercurrent</Modifier>	
+	</Esoterica>
+
+	<Esoterica Name="Mod_trib_gong1_lightningdip">
+		<DisplayName>Lightning Dip</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>Circulate your Qi in a way that imitate the proprieties of lightning. Doing so will purify one's body and fundamentaly increase one's Max Qi.</Desc>
+		<GLevel>Qi</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+		<EffectDesc>[size=10][color=#D06508]Significantly increases Max Qi.[/color][/size]</EffectDesc>
+		<Modifier>Mod_trib_modifiers_gong1_lightningdip</Modifier>	
+	</Esoterica>
+
+</List></Esotericas>
