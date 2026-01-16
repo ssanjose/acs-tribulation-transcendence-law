@@ -1,0 +1,27 @@
+<DamageDefs><List>
+
+     <Damage Name="Mod_trib_damage1">
+        <DisplayName>Electrical Shock</DisplayName>
+        <Lable>Shui</Lable>
+        <TreatConstant>0</TreatConstant>
+        <ValueMin>0.1</ValueMin>
+        <ValueMax>0.6</ValueMax>
+        <Pain>0.2</Pain>
+        <Trend>0.05</Trend>
+        <Previous></Previous>
+        <Next></Next>
+    </Damage>
+
+    <Damage Name="Mod_trib_damage2">
+        <DisplayName>Electrocution</DisplayName>
+        <Lable>Shui</Lable>
+        <TreatConstant>0</TreatConstant>
+        <ValueMin>0.2</ValueMin>
+        <ValueMax>1</ValueMax>
+        <Pain>0.6</Pain>
+        <Trend>0.1</Trend>
+        <Previous></Previous>
+        <Next></Next>
+    </Damage>
+
+</List></DamageDefs>

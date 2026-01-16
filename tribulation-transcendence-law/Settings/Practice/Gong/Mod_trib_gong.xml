@@ -44,7 +44,7 @@
 <!-- CS -->
 
 			<Stage Name="Mod_trib_law_stage2" Level="4">
-				<DisplayName>Lightning Tempering</DisplayName>
+				<DisplayName>Tribulation Lightning Tempering</DisplayName>
 				<Desc>The second step. Bolster the body then confront the first heavenly tribulation to acquire a spark of Tribulation Lightning.</Desc>
 				<Value>2500</Value>
 				<Necks>
@@ -63,6 +63,39 @@
 						<NeckCountdown>2400</NeckCountdown>
 						<ThunderValue>2000</ThunderValue>
 						<AddModifier></AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
+      <Stage Name="Mod_trib_law_stage3" Level="6">
+				<DisplayName>Tribulation Lightning Assimilation</DisplayName>
+				<Desc>The third step. Assimilate the power of lightning to temper one's Qi and form a Golden Core.</Desc>
+				<Value>5000</Value>
+				<Necks>
+					<Neck Location="0.3" Kind="Chance">
+						<DisplayName>Lightning Assimilation</DisplayName>
+						<Desc>Assimilate the absorbed tribulation lightning and use it to temper one's Qi. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh, organs, and meridians.[/color]</Desc>
+						<CostTime>350</CostTime>
+						<SuccessChange>0.4</SuccessChange>
+						<FailedChangeAdd>0.2</FailedChangeAdd>
+						<Damages>
+              <li PartKind="Flesh" Name="Mod_trib_damage1" Rate="1"/>
+              <li PartKind="Organ" Name="Mod_trib_damage1" Rate="1"/>
+              <li PartKind="Meridian" Name="Jin_ThunderDamage" Rate="1"/>
+						</Damages>
+						<AddModifier></AddModifier>
+					</Neck>
+          <Neck Location="0.8" Kind="Thunder">
+						<DisplayName>Stealing Tribulation</DisplayName>
+						<Desc>Enrage the heavens and absorb tribulation lightning in one's body to prepare for Golden Core formation.</Desc>
+						<NeckCountdown>4200</NeckCountdown>
+						<ThunderValue>4000</ThunderValue>
+						<AddModifier></AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>Lightning Core</DisplayName>
+						<Desc>Condense the tempered tribulation Qi and merge it into a Golden Core. </Desc>
+						<AddModifier>Gong_Gold</AddModifier>
 					</Neck>
 				</Necks>
 			</Stage>
