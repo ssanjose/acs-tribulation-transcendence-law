@@ -34,8 +34,8 @@
 					<Neck Location="1" Kind="Thunder">
 						<DisplayName>Lightning Purification</DisplayName>
 						<Desc>Purify the body with lightning Qi. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh.[/color]</Desc>
-						<NeckCountdown>100</NeckCountdown>
-						<ThunderValue>2000</ThunderValue>
+						<NeckCountdown>1200</NeckCountdown>
+						<ThunderValue>1000</ThunderValue>
 						<AddModifier>Gong_Qi</AddModifier>
 					</Neck>
 				</Necks>
@@ -45,28 +45,27 @@
 
 			<Stage Name="Mod_trib_law_stage2" Level="4">
 				<DisplayName>Lightning Tempering</DisplayName>
-				<Desc>The second step. Bolster the body then confront the first heavenly tribulation.</Desc>
-				<Value>2000</Value>
+				<Desc>The second step. Bolster the body then confront the first heavenly tribulation to acquire a spark of Tribulation Lightning.</Desc>
+				<Value>2500</Value>
 				<Necks>
-					<Neck Location="0.5" Kind="Chance">
+					<Neck Location="0.4" Kind="Chance">
 						<DisplayName>Lightning Integration</DisplayName>
 				        <Desc>Harmonize lightning Qi with the help of medicine to prepare the body for the heavenly tribulation.</Desc>
-						<CostTime>100</CostTime>
+						<CostTime>150</CostTime>
 						<ItemCost>
-			                <Item name= "Item_Dan_Ling"/>
+			        <Item name= "Item_Dan_Ling"/>
 						</ItemCost>
 						<AddModifier>Mod_trib_modifiers_trib1</AddModifier>
 					</Neck>
 					<Neck Location="1" Kind="Thunder">
-						<DisplayName>Tempering Tribulation</DisplayName>
-						<Desc>Overcome the heavenly tribulation and absorb lightning to advance.</Desc>
-						<NeckCountdown>4200</NeckCountdown>
-						<ThunderValue>1000</ThunderValue>
+						<DisplayName>Stealing Tribulation</DisplayName>
+						<Desc>Overcome the heavenly tribulation and absorb tribulation lightning in one's body to advance.</Desc>
+						<NeckCountdown>2400</NeckCountdown>
+						<ThunderValue>2000</ThunderValue>
 						<AddModifier></AddModifier>
 					</Neck>
 				</Necks>
 			</Stage>
-
 
     </Stages>
   </Gong>
