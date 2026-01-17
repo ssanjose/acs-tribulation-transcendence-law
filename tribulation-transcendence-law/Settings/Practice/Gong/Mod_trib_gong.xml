@@ -100,6 +100,50 @@
 				</Necks>
 			</Stage>
 
+<!-- GC -->
+
+      <Stage Name="Mod_trib_law_stage4" Level="9">
+				<DisplayName>Tribulation Saint Core</DisplayName>
+				<Desc>The third step. Call upon the heavens and bring down the countless tribulations to refine the body and Golden Core and bring forth the purest lightning-attuned nascent soul.</Desc>
+				<Value>100000</Value>
+				<Necks>
+					<Neck Location="0.1" Kind="Thunder">
+						<DisplayName>Lightning Assimilation</DisplayName>
+						<Desc>Overcome the tribulation and use it to temper one's Golden Core. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh and organs.[/color]</Desc>
+            <NeckCountdown>4200</NeckCountdown>
+            <ThunderValue>20000</ThunderValue>
+						<SuccessChange>0.2</SuccessChange>
+						<FailedChangeAdd>0.2</FailedChangeAdd>
+						<Damages>
+              <li PartKind="Flesh" Name="Mod_trib_damage1" Rate="1"/>
+              <li PartKind="Organ" Name="Mod_trib_damage1" Rate="1"/>
+						</Damages>
+						<AddModifier></AddModifier>
+					</Neck>
+          <Neck Location="0.2" Kind="Thunder">
+						<DisplayName>Lightning Assimilation</DisplayName>
+						<Desc>Overcome the tribulation and use it to temper one's Golden Core. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh and organs.[/color]</Desc>
+            <NeckCountdown>4200</NeckCountdown>
+            <ThunderValue>30000</ThunderValue>
+						<SuccessChange>0.2</SuccessChange>
+						<FailedChangeAdd>0.2</FailedChangeAdd>
+						<Damages>
+              <li PartKind="Flesh" Name="Mod_trib_damage1" Rate="1"/>
+              <li PartKind="Organ" Name="Mod_trib_damage1" Rate="1"/>
+						</Damages>
+						<AddModifier></AddModifier>
+					</Neck>
+          <!-- Add more tribulation necks from 0.1 - 0.9 -->
+          <Neck Location="1" Kind="Thunder">
+						<DisplayName>Nine-Colored Tribulation Lightning Descent</DisplayName>
+						<Desc>Overcome the nine-colored heavenly tribulation lightning and remold your body and Golden Core to perfection. Giving birth to a Nascent Soul.</Desc>
+						<NeckCountdown>4200</NeckCountdown>
+						<ThunderValue>120000</ThunderValue>
+						<AddModifier></AddModifier>
+					</Neck>
+				</Necks>
+			</Stage>
+
     </Stages>
   </Gong>
 
