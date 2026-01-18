@@ -28,4 +28,19 @@
 		<Modifier>Mod_trib_modifiers_gong1_lightningdip</Modifier>	
 	</Esoterica>
 
+<!-- CS -->
+
+	<Esoterica Name="Mod_trib_gong1_innerpulse">
+		<DisplayName>Inner Pulse</DisplayName>
+		<Icon>res/Sprs/ui/icon_jichu</Icon>
+		<StarLevel>0</StarLevel>
+		<Difficulty>3</Difficulty>
+		<Desc>Train your inner Qi current to circulate in a way akin to a pulse. Doing so will fortify your body and greatly improve Qi recovery rate.</Desc>
+		<GLevel>Dan1</GLevel>
+		<Element>Shui</Element>
+		<Type>Gong</Type>
+    <EffectDesc>[size=10][color=#D06508]Increases Constitution by 10%.\nGreatly increase Qi recovery rate.[/color][/size]</EffectDesc>
+		<Modifier>Mod_trib_modifiers_gong1_innerpulse</Modifier>	
+	</Esoterica>
+
 </List></Esotericas>

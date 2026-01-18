@@ -24,4 +24,17 @@
 		</Properties>
 	</Modifier>
 
+<!-- CS -->
+
+	<Modifier Name="Mod_trib_modifiers_gong1_innerpulse" Type="Normal">
+		<DisplayName>Inner Pulse</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+        <BaseFive>0,1,0,0,0</BaseFive>
+		<Properties>
+      <li Name="LingAbsorbSpeed" AddP="5"/>
+		</Properties>
+	</Modifier>
+
 </List></ModifierDefs>
