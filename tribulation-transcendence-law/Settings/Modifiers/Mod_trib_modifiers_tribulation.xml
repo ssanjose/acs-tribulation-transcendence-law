@@ -15,4 +15,34 @@
 		</Properties>
 	</Modifier> 
 
+	<Modifier Name="Mod_trib_modifiers_trib2" Type="Normal">
+		<DisplayName>Mod_trib_gong1_trib2</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRate" AddV="0.02"/>
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="0.02"/>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.02"/>
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="0.02"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="0.02"/>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="0.02"/>
+		</Properties>
+	</Modifier> 
+
+  <Modifier Name="Mod_trib_modifiers_trib3" Type="Normal">
+		<DisplayName>Mod_trib_gong1_trib3</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_ShieldConversionRate" AddV="0.03"/>
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="0.03"/>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.03"/>
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="0.03"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="0.03"/>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="0.03"/>
+		</Properties>
+	</Modifier> 
+
 </List></ModifierDefs>

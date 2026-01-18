@@ -52,9 +52,6 @@
 						<DisplayName>Lightning Integration</DisplayName>
 				        <Desc>Harmonize lightning Qi with the help of medicine to prepare the body for the heavenly tribulation.</Desc>
 						<CostTime>150</CostTime>
-						<ItemCost>
-			        <Item name= "Item_Dan_Ling"/>
-						</ItemCost>
 						<AddModifier>Mod_trib_modifiers_trib1</AddModifier>
 					</Neck>
 					<Neck Location="1" Kind="Thunder">
@@ -81,16 +78,16 @@
 						<Damages>
               <li PartKind="Flesh" Name="Mod_trib_damage1" Rate="1"/>
               <li PartKind="Organ" Name="Mod_trib_damage1" Rate="1"/>
-              <li PartKind="Meridian" Name="Jin_ThunderDamage" Rate="1"/>
+              <li PartKind="Meridian" Name="Shui_ThunderDamage" Rate="1"/>
 						</Damages>
-						<AddModifier></AddModifier>
+						<AddModifier>Mod_trib_modifiers_trib1</AddModifier>
 					</Neck>
           <Neck Location="0.8" Kind="Thunder">
 						<DisplayName>Stealing Tribulation</DisplayName>
 						<Desc>Enrage the heavens and absorb tribulation lightning in one's body to prepare for Golden Core formation.</Desc>
 						<NeckCountdown>4200</NeckCountdown>
 						<ThunderValue>4000</ThunderValue>
-						<AddModifier></AddModifier>
+						<AddModifier>Mod_trib_modifiers_trib2</AddModifier>
 					</Neck>
 					<Neck Location="1" Kind="Gold">
 						<DisplayName>Lightning Core</DisplayName>
@@ -118,20 +115,45 @@
               <li PartKind="Flesh" Name="Mod_trib_damage1" Rate="1"/>
               <li PartKind="Organ" Name="Mod_trib_damage1" Rate="1"/>
 						</Damages>
-						<AddModifier></AddModifier>
+						<AddModifier>Mod_trib_modifiers_trib3</AddModifier>
 					</Neck>
           <Neck Location="0.2" Kind="Thunder">
 						<DisplayName>Lightning Assimilation</DisplayName>
 						<Desc>Overcome the tribulation and use it to temper one's Golden Core. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh and organs.[/color]</Desc>
             <NeckCountdown>4200</NeckCountdown>
-            <ThunderValue>30000</ThunderValue>
+            <ThunderValue>25000</ThunderValue>
 						<SuccessChange>0.2</SuccessChange>
 						<FailedChangeAdd>0.2</FailedChangeAdd>
 						<Damages>
               <li PartKind="Flesh" Name="Mod_trib_damage1" Rate="1"/>
               <li PartKind="Organ" Name="Mod_trib_damage1" Rate="1"/>
 						</Damages>
-						<AddModifier></AddModifier>
+						<AddModifier>Mod_trib_modifiers_trib3</AddModifier>
+					</Neck>
+          <Neck Location="0.3" Kind="Thunder">
+						<DisplayName>Lightning Assimilation</DisplayName>
+						<Desc>The heavens are enraged. Overcome the tribulation and use it to temper one's Golden Core. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh and organs.[/color]</Desc>
+            <NeckCountdown>2400</NeckCountdown>
+            <ThunderValue>50000</ThunderValue>
+						<SuccessChange>0.2</SuccessChange>
+						<FailedChangeAdd>0.2</FailedChangeAdd>
+						<Damages>
+              <li PartKind="Flesh" Name="Mod_trib_damage2" Rate="1"/>
+              <li PartKind="Meridian" Name="Shui_ThunderDamage" Rate="1"/>
+						</Damages>
+						<AddModifier>Mod_trib_modifiers_trib3</AddModifier>
+					</Neck>
+          <Neck Location="0.4" Kind="Thunder">
+						<DisplayName>Lightning Assimilation</DisplayName>
+						<Desc>Overcome the tribulation and use it to temper one's Golden Core. However, it looks like the heavens are planning something nefarious. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh and organs.[/color]</Desc>
+            <NeckCountdown>2400</NeckCountdown>
+            <ThunderValue>20000</ThunderValue>
+						<SuccessChange>0.1</SuccessChange>
+						<FailedChangeAdd>0.2</FailedChangeAdd>
+						<Damages>
+              <li PartKind="Flesh" Name="Mod_trib_damage1" Rate="1"/>
+						</Damages>
+						<AddModifier>Mod_trib_modifiers_trib1</AddModifier>
 					</Neck>
           <!-- Add more tribulation necks from 0.1 - 0.9 -->
           <Neck Location="1" Kind="Thunder">
