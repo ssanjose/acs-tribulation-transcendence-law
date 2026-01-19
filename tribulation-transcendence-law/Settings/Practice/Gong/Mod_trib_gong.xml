@@ -44,7 +44,7 @@
 <!-- CS -->
 
 			<Stage Name="Mod_trib_law_stage2" Level="4">
-				<DisplayName>Tribulation Lightning Tempering</DisplayName>
+				<DisplayName>Tribulation Tempering</DisplayName>
 				<Desc>The second step. Bolster the body then confront the first heavenly tribulation to acquire a spark of Tribulation Lightning.</Desc>
 				<Value>2500</Value>
 				<Necks>
@@ -65,12 +65,12 @@
 			</Stage>
 
       <Stage Name="Mod_trib_law_stage3" Level="6">
-				<DisplayName>Tribulation Lightning Assimilation</DisplayName>
+				<DisplayName>Tribulation Assimilation</DisplayName>
 				<Desc>The third step. Assimilate the power of lightning to temper one's Qi and form a Golden Core.</Desc>
 				<Value>5000</Value>
 				<Necks>
 					<Neck Location="0.3" Kind="Chance">
-						<DisplayName>Lightning Assimilation</DisplayName>
+						<DisplayName>Tribulation Integration</DisplayName>
 						<Desc>Assimilate the absorbed tribulation lightning and use it to temper one's Qi. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh, organs, and meridians.[/color]</Desc>
 						<CostTime>350</CostTime>
 						<SuccessChange>0.4</SuccessChange>
@@ -84,13 +84,13 @@
 					</Neck>
           <Neck Location="0.8" Kind="Thunder">
 						<DisplayName>Stealing Tribulation</DisplayName>
-						<Desc>Enrage the heavens and absorb tribulation lightning in one's body to prepare for Golden Core formation.</Desc>
+						<Desc>Enrage the heavens and absorb tribulation lightning in the body to prepare for Golden Core formation.</Desc>
 						<NeckCountdown>4200</NeckCountdown>
 						<ThunderValue>4000</ThunderValue>
 						<AddModifier>Mod_trib_modifiers_trib2</AddModifier>
 					</Neck>
 					<Neck Location="1" Kind="Gold">
-						<DisplayName>Lightning Core</DisplayName>
+						<DisplayName>Tribulation Core</DisplayName>
 						<Desc>Condense the tempered tribulation Qi and merge it into a Golden Core. </Desc>
 						<AddModifier>Gong_Gold</AddModifier>
 					</Neck>
@@ -100,12 +100,12 @@
 <!-- GC -->
 
       <Stage Name="Mod_trib_law_stage4" Level="9">
-				<DisplayName>Tribulation Saint Core</DisplayName>
+				<DisplayName>Tribulation Core</DisplayName>
 				<Desc>The third step. Call upon the heavens and bring down the countless tribulations to refine the body and Golden Core and bring forth the purest lightning-attuned nascent soul.</Desc>
 				<Value>100000</Value>
 				<Necks>
 					<Neck Location="0.1" Kind="Thunder">
-						<DisplayName>Lightning Assimilation</DisplayName>
+						<DisplayName>Tribulation Tempering</DisplayName>
 						<Desc>Overcome the tribulation and use it to temper one's Golden Core. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh and organs.[/color]</Desc>
             <NeckCountdown>4200</NeckCountdown>
             <ThunderValue>20000</ThunderValue>
@@ -118,7 +118,7 @@
 						<AddModifier>Mod_trib_modifiers_trib3</AddModifier>
 					</Neck>
           <Neck Location="0.2" Kind="Thunder">
-						<DisplayName>Lightning Assimilation</DisplayName>
+						<DisplayName>Tribulation Tempering</DisplayName>
 						<Desc>Overcome the tribulation and use it to temper one's Golden Core. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh and organs.[/color]</Desc>
             <NeckCountdown>4200</NeckCountdown>
             <ThunderValue>25000</ThunderValue>
@@ -131,7 +131,7 @@
 						<AddModifier>Mod_trib_modifiers_trib3</AddModifier>
 					</Neck>
           <Neck Location="0.3" Kind="Thunder">
-						<DisplayName>Lightning Assimilation</DisplayName>
+						<DisplayName>Tribulation Tempering</DisplayName>
 						<Desc>The heavens are enraged. Overcome the tribulation and use it to temper one's Golden Core. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh and organs.[/color]</Desc>
             <NeckCountdown>2400</NeckCountdown>
             <ThunderValue>50000</ThunderValue>
@@ -144,10 +144,10 @@
 						<AddModifier>Mod_trib_modifiers_trib3</AddModifier>
 					</Neck>
           <Neck Location="0.4" Kind="Thunder">
-						<DisplayName>Lightning Assimilation</DisplayName>
+						<DisplayName>Tribulation Tempering</DisplayName>
 						<Desc>Overcome the tribulation and use it to temper one's Golden Core. However, it looks like the heavens are planning something nefarious. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh and organs.[/color]</Desc>
             <NeckCountdown>2400</NeckCountdown>
-            <ThunderValue>20000</ThunderValue>
+            <ThunderValue>35000</ThunderValue>
 						<SuccessChange>0.1</SuccessChange>
 						<FailedChangeAdd>0.2</FailedChangeAdd>
 						<Damages>
