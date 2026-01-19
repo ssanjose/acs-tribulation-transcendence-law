@@ -146,8 +146,8 @@
           <Neck Location="0.4" Kind="Thunder">
 						<DisplayName>Tribulation Tempering</DisplayName>
 						<Desc>Overcome the tribulation and use it to temper one's Golden Core. However, it looks like the heavens are planning something nefarious. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh and organs.[/color]</Desc>
-            <NeckCountdown>2400</NeckCountdown>
-            <ThunderValue>35000</ThunderValue>
+            <NeckCountdown>4200</NeckCountdown>
+            <ThunderValue>32000</ThunderValue>
 						<SuccessChange>0.1</SuccessChange>
 						<FailedChangeAdd>0.2</FailedChangeAdd>
 						<Damages>
@@ -155,12 +155,74 @@
 						</Damages>
 						<AddModifier>Mod_trib_modifiers_trib1</AddModifier>
 					</Neck>
+          <Neck Location="0.5" Kind="Thunder">
+						<DisplayName>Tribulation Tempering</DisplayName>
+						<Desc>Overcome the tribulation and use it to temper one's Golden Core. However, it looks like the heavens are planning something nefarious. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh and organs.[/color]</Desc>
+            <NeckCountdown>4200</NeckCountdown>
+            <ThunderValue>34000</ThunderValue>
+						<SuccessChange>0.1</SuccessChange>
+						<FailedChangeAdd>0.2</FailedChangeAdd>
+						<Damages>
+              <li PartKind="Flesh" Name="Mod_trib_damage1" Rate="1"/>
+						</Damages>
+						<AddModifier>Mod_trib_modifiers_trib1</AddModifier>
+					</Neck>
+          <Neck Location="0.6" Kind="Thunder">
+						<DisplayName>Tribulation Tempering</DisplayName>
+						<Desc>Overcome the tribulation and use it to temper one's Golden Core. However, it looks like the heavens are planning something nefarious. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh and organs.[/color]</Desc>
+            <NeckCountdown>4200</NeckCountdown>
+            <ThunderValue>36000</ThunderValue>
+						<SuccessChange>0.1</SuccessChange>
+						<FailedChangeAdd>0.2</FailedChangeAdd>
+						<Damages>
+              <li PartKind="Flesh" Name="Mod_trib_damage1" Rate="1"/>
+						</Damages>
+						<AddModifier>Mod_trib_modifiers_trib1</AddModifier>
+					</Neck>
+          <Neck Location="0.7" Kind="Thunder">
+						<DisplayName>Tribulation Tempering</DisplayName>
+						<Desc>Overcome the tribulation and use it to temper one's Golden Core. However, it looks like the heavens are planning something nefarious. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh and organs.[/color]</Desc>
+            <NeckCountdown>4200</NeckCountdown>
+            <ThunderValue>38000</ThunderValue>
+						<SuccessChange>0.1</SuccessChange>
+						<FailedChangeAdd>0.2</FailedChangeAdd>
+						<Damages>
+              <li PartKind="Flesh" Name="Mod_trib_damage1" Rate="1"/>
+						</Damages>
+						<AddModifier>Mod_trib_modifiers_trib1</AddModifier>
+					</Neck>
+          <Neck Location="0.8" Kind="Thunder">
+						<DisplayName>Tribulation Tempering</DisplayName>
+						<Desc>Overcome the tribulation and use it to temper one's Golden Core. However, it looks like the heavens are planning something nefarious. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh and organs.[/color]</Desc>
+            <NeckCountdown>4200</NeckCountdown>
+            <ThunderValue>40000</ThunderValue>
+						<SuccessChange>0.1</SuccessChange>
+						<FailedChangeAdd>0.2</FailedChangeAdd>
+						<Damages>
+              <li PartKind="Flesh" Name="Mod_trib_damage1" Rate="1"/>
+						</Damages>
+						<AddModifier>Mod_trib_modifiers_trib1</AddModifier>
+					</Neck>
+          <Neck Location="0.9" Kind="Thunder">
+						<DisplayName>Tribulation Tempering</DisplayName>
+						<Desc>It is abnormal this time. Overcome the empowered tribulation and use it to temper one's Golden Core. [color=#D06508]\nFailure to control the lightning during the purification may injure one's flesh, organs, and meridians. Possible Death can occur.[/color]</Desc>
+            <NeckCountdown>2400</NeckCountdown>
+            <ThunderValue>100000</ThunderValue>
+						<SuccessChange>0.1</SuccessChange>
+						<FailedChangeAdd>0.2</FailedChangeAdd>
+						<Damages>
+              <li PartKind="Flesh" Name="Mod_trib_damage2" Rate="1"/>
+              <li PartKind="Organ" Name="Mod_trib_damage2" Rate="1"/>
+              <li PartKind="Meridian" Name="Shui_ThunderDamage" Rate="2"/>
+						</Damages>
+						<AddModifier>Mod_trib_modifiers_trib5</AddModifier>
+					</Neck>
           <!-- Add more tribulation necks from 0.1 - 0.9 -->
           <Neck Location="1" Kind="Thunder">
 						<DisplayName>Nine-Colored Tribulation Lightning Descent</DisplayName>
-						<Desc>Overcome the nine-colored heavenly tribulation lightning and remold your body and Golden Core to perfection. Giving birth to a Nascent Soul.</Desc>
-						<NeckCountdown>4200</NeckCountdown>
-						<ThunderValue>120000</ThunderValue>
+						<Desc>The primordial heavens' final attack. Overcome the nine-colored heavenly tribulation lightning's descent and remold your body and Golden Core to perfection. Giving birth to a Nascent Soul.</Desc>
+						<NeckCountdown>4000</NeckCountdown>
+						<ThunderValue>200000</ThunderValue>
 						<AddModifier></AddModifier>
 					</Neck>
 				</Necks>
